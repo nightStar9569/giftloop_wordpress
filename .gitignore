@@ -1,0 +1,469 @@
+# GiftLoop WordPress Project - .gitignore
+# Comprehensive ignore file for WordPress development with GiftLoop plugins
+
+# =============================================================================
+# WORDPRESS CORE FILES
+# =============================================================================
+
+# WordPress core files (if not managing WordPress via Composer)
+wp-config.php
+wp-config-sample.php
+wp-config-local.php
+wp-config-*.php
+
+# WordPress uploads directory
+wp-content/uploads/
+wp-content/uploads/*
+
+# WordPress cache and temporary files
+wp-content/cache/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/backup-db/
+wp-content/backups/
+wp-content/blogs.dir/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+
+# WordPress debug logs
+wp-content/debug.log
+wp-content/error_log
+wp-content/php_error.log
+
+# =============================================================================
+# GIFTLOOP SPECIFIC FILES
+# =============================================================================
+
+# GiftLoop activation and setup files (remove after production setup)
+wp-content/plugins/activate-giftloop.php
+wp-content/plugins/force-activate-giftloop.php
+
+# GiftLoop test files
+wp-content/plugins/giftloop-core/test-*.php
+wp-content/plugins/*/test-*.php
+
+# GiftLoop temporary files
+wp-content/plugins/giftloop-*/temp/
+wp-content/plugins/giftloop-*/cache/
+wp-content/plugins/giftloop-*/logs/
+
+# =============================================================================
+# DATABASE FILES
+# =============================================================================
+
+# Database dumps and backups
+*.sql
+*.sql.gz
+*.sql.bz2
+*.sql.zip
+database/
+db/
+backup/
+backups/
+dump/
+
+# Database configuration files
+db-config.php
+database.php
+db.php
+
+# =============================================================================
+# CREDENTIALS AND SECRETS
+# =============================================================================
+
+# API Keys and Secrets
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+*.env
+
+# Stripe configuration
+stripe-keys.php
+stripe-config.php
+stripe-secrets.php
+
+# OAuth credentials
+oauth-credentials.php
+google-oauth.php
+facebook-oauth.php
+
+# Payment gateway credentials
+payment-config.php
+gateway-keys.php
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+*.csr
+ssl/
+certificates/
+
+# =============================================================================
+# NODE.JS AND PACKAGE MANAGERS
+# =============================================================================
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Composer dependencies
+vendor/
+composer.lock
+composer.phar
+
+# Bower dependencies
+bower_components/
+
+# =============================================================================
+# BUILD AND COMPILATION FILES
+# =============================================================================
+
+# Compiled CSS and JS
+*.min.css
+*.min.js
+*.map
+dist/
+build/
+assets/dist/
+assets/build/
+
+# Sass/SCSS compilation
+.sass-cache/
+*.css.map
+
+# TypeScript compilation
+*.tsbuildinfo
+
+# =============================================================================
+# DEVELOPMENT TOOLS
+# =============================================================================
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Editor config files
+.editorconfig
+.eslintrc*
+.prettierrc*
+.stylelintrc*
+
+# =============================================================================
+# LOGS AND DEBUGGING
+# =============================================================================
+
+# Application logs
+logs/
+*.log
+error_log
+access_log
+
+# Debug files
+debug/
+debug.log
+php_errors.log
+
+# =============================================================================
+# TEMPORARY AND CACHE FILES
+# =============================================================================
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+.temp/
+
+# Cache directories
+cache/
+.cache/
+wp-content/cache/
+wp-content/advanced-cache.php
+
+# Session files
+sessions/
+session/
+
+# =============================================================================
+# UPLOADED FILES AND MEDIA
+# =============================================================================
+
+# User uploaded content
+wp-content/uploads/
+wp-content/uploads/*
+
+# Media files (if not managing via Git)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.mp3
+*.wav
+*.ogg
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.zip
+*.rar
+*.7z
+
+# =============================================================================
+# BACKUP AND ARCHIVE FILES
+# =============================================================================
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+*.saved
+
+# Archive files
+*.tar
+*.tar.gz
+*.tar.bz2
+*.zip
+*.rar
+*.7z
+
+# =============================================================================
+# TESTING AND QUALITY ASSURANCE
+# =============================================================================
+
+# Test coverage reports
+coverage/
+.nyc_output/
+coverage.xml
+coverage.json
+
+# PHPUnit
+.phpunit.result.cache
+phpunit.xml
+
+# Code quality tools
+phpcs.xml
+phpstan.neon
+phpstan.neon.dist
+
+# =============================================================================
+# DEPLOYMENT AND CI/CD
+# =============================================================================
+
+# Deployment configuration
+deploy/
+deployment/
+.deploy/
+.deployment
+
+# CI/CD configuration
+.github/
+.gitlab-ci.yml
+.travis.yml
+.circleci/
+azure-pipelines.yml
+
+# =============================================================================
+# WORDPRESS PLUGINS AND THEMES (THIRD PARTY)
+# =============================================================================
+
+# Third-party plugins (if not managing via Composer)
+wp-content/plugins/akismet/
+wp-content/plugins/hello.php
+wp-content/plugins/wordpress-seo/
+wp-content/plugins/contact-form-7/
+wp-content/plugins/woocommerce/
+wp-content/plugins/jetpack/
+
+# Third-party themes
+wp-content/themes/twentytwenty*/
+wp-content/themes/twentynineteen/
+wp-content/themes/twentytwenty/
+wp-content/themes/twentytwentyone/
+wp-content/themes/twentytwentytwo/
+wp-content/themes/twentytwentythree/
+wp-content/themes/twentytwentyfour/
+
+# =============================================================================
+# WORDPRESS ADMIN AND CONFIGURATION
+# =============================================================================
+
+# WordPress admin files (if not managing)
+wp-admin/
+
+# WordPress includes (if not managing)
+wp-includes/
+
+# WordPress core files (if not managing)
+wp-*.php
+xmlrpc.php
+readme.html
+license.txt
+
+# =============================================================================
+# GIFTLOOP SPECIFIC CONFIGURATIONS
+# =============================================================================
+
+# GiftLoop configuration files
+giftloop-config.php
+giftloop-secrets.php
+giftloop-keys.php
+
+# GiftLoop database files
+giftloop-db/
+giftloop-database/
+
+# GiftLoop logs
+giftloop-logs/
+giftloop-debug.log
+
+# GiftLoop cache
+giftloop-cache/
+giftloop-temp/
+
+# =============================================================================
+# SECURITY FILES
+# =============================================================================
+
+# Security plugins and files
+wp-content/plugins/wordfence/
+wp-content/plugins/sucuri-scanner/
+wp-content/plugins/all-in-one-wp-security-and-firewall/
+wp-content/plugins/better-wp-security/
+wp-content/plugins/limit-login-attempts-reloaded/
+
+# Security configuration
+.htaccess
+robots.txt
+security.php
+security-config.php
+
+# =============================================================================
+# MONITORING AND ANALYTICS
+# =============================================================================
+
+# Analytics and tracking files
+analytics/
+tracking/
+monitoring/
+
+# Performance monitoring
+newrelic.ini
+newrelic.php
+
+# =============================================================================
+# CUSTOM EXCEPTIONS
+# =============================================================================
+
+# Allow specific files that should be tracked
+!wp-content/plugins/giftloop-core/README.md
+!wp-content/plugins/giftloop-company/README.md
+!wp-content/plugins/giftloop-payments/README.md
+!wp-content/themes/giftloop-theme/README.md
+!wp-content/themes/giftloop-theme/DEPLOYMENT.md
+!wp-content/themes/giftloop-theme/TESTING.md
+!wp-content/themes/giftloop-theme/AUTHENTICATION.md
+
+# Allow documentation files
+!*.md
+!docs/
+!documentation/
+
+# Allow configuration templates (but not actual configs)
+!wp-config-sample.php
+!giftloop-config-sample.php
+!stripe-config-sample.php
+
+# =============================================================================
+# DEVELOPMENT ENVIRONMENT
+# =============================================================================
+
+# Local development files
+local/
+development/
+dev/
+staging/
+
+# Docker files (if using containers)
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# =============================================================================
+# GIT SPECIFIC
+# =============================================================================
+
+# Git hooks (if custom)
+.git/hooks/
+hooks/
+
+# Git configuration
+.git/config
+.gitattributes
+
+# =============================================================================
+# OPERATING SYSTEM FILES
+# =============================================================================
+
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =============================================================================
+# FINAL NOTES
+# =============================================================================
+
+# Remember to:
+# 1. Never commit wp-config.php with real database credentials
+# 2. Never commit .env files with API keys
+# 3. Never commit database dumps
+# 4. Never commit uploaded user content
+# 5. Never commit cache files
+# 6. Always use environment variables for sensitive data
+# 7. Keep backup files out of version control
+# 8. Remove this file from production if it contains sensitive paths
